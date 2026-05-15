@@ -124,7 +124,7 @@ export default function PackingListScreen() {
                 </div>
             </header>
 
-            <div className="flex-1 overflow-y-auto pb-36">
+            <div className="flex-1 overflow-y-auto pb-44">
                 <div className="p-4 flex items-center justify-between border-b border-slate/5 dark:border-white/5 sticky top-0 z-10 bg-cloud/80 dark:bg-dark-bg/80 backdrop-blur-md">
                     <button 
                         onClick={() => setHidePacked(!hidePacked)}
@@ -244,7 +244,7 @@ export default function PackingListScreen() {
                 </div>
             </div>
 
-            <div className="absolute bottom-0 left-0 right-0 p-4 pb-safe bg-gradient-to-t from-cloud via-cloud/95 to-transparent dark:from-dark-bg dark:via-dark-bg/95 pointer-events-none">
+            <div className="absolute bottom-8 left-0 right-0 p-4 pb-safe bg-gradient-to-t from-cloud via-cloud/95 to-transparent dark:from-dark-bg dark:via-dark-bg/95 pointer-events-none">
                 <form onSubmit={handleAddItem} className="relative max-w-sm mx-auto pointer-events-auto">
                     <input 
                         type="text"
