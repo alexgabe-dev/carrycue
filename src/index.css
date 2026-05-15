@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "SF Pro Text", -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  --color-primary: #172A3A;
+  --color-accent: #FF6B5A;
+  --color-secondary: #DDF3F5;
+  --color-sand: #F6E8D5;
+  --color-mint: #8ED6C9;
+  --color-cloud: #F8FAFC;
+  --color-slate: #64748B;
+  
+  --color-dark-bg: #0F172A;
+  --color-dark-card: #1E293B;
+  --color-dark-text: #F8FAFC;
+  --color-dark-text-secondary: #CBD5E1;
+  --color-dark-accent: #FF7A68;
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 16px);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 16px);
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cloud);
+    color: var(--color-primary);
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  .dark body {
+    background-color: var(--color-dark-bg);
+    color: var(--color-dark-text);
+  }
+
+  /* Hide scrollbars globally for a cleaner mobile app feel */
+  ::-webkit-scrollbar {
+    width: 0px;
+    height: 0px;
+    background: transparent;
+  }
+
+  * {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+  }
+}
+
+/* Hide number input arrows */
+@layer base {
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+

@@ -1,0 +1,6 @@
+{
+  "name": "CarryCue",
+  "description": "Smart travel packing lists for every trip. Plan, pack, and forget less.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
